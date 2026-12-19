@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 664" width="840" height="664" font-family="Helvetica, Arial, sans-serif">
+<rect width="840" height="664" fill="#ffffff"/>
+<text x="420.0" y="36" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">ESP32 → 3.5" SPI TFT Touch Display (ILI9488 + XPT2046)</text>
+<rect x="40" y="64" width="240" height="560" rx="12" fill="#1f2a44"/>
+<text x="160" y="96" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">ESP32 Dev Module</text>
+<rect x="560" y="64" width="240" height="560" rx="12" fill="#b3261e"/>
+<text x="680" y="96" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">3.5" TFT (KMRTM35018)</text>
+<g stroke-width="6" stroke-linecap="round">
+<line x1="280" y1="128" x2="560" y2="128" stroke="#e0262b"/>
+<line x1="280" y1="162" x2="560" y2="162" stroke="#222222"/>
+<line x1="280" y1="196" x2="560" y2="196" stroke="#f28c00"/>
+<line x1="280" y1="230" x2="560" y2="230" stroke="#8e44ad"/>
+<line x1="280" y1="264" x2="560" y2="264" stroke="#e6c200"/>
+<line x1="280" y1="298" x2="560" y2="298" stroke="#1f6fe0"/>
+<line x1="280" y1="332" x2="560" y2="332" stroke="#2e9e44"/>
+<line x1="280" y1="366" x2="560" y2="366" stroke="#ff6fa8"/>
+<line x1="280" y1="434" x2="560" y2="434" stroke="#2e9e44"/>
+<line x1="280" y1="468" x2="560" y2="468" stroke="#00a5a8"/>
+<line x1="280" y1="502" x2="560" y2="502" stroke="#1f6fe0"/>
+<line x1="280" y1="536" x2="560" y2="536" stroke="#8a5a2b"/>
+<line x1="280" y1="570" x2="560" y2="570" stroke="#9aa0a6"/>
+</g>
+<line x1="500" y1="400" x2="560" y2="400" stroke="#bbb" stroke-width="4" stroke-dasharray="6 5"/>
+<text x="490" y="405" text-anchor="end" font-size="14" font-weight="bold" fill="#c0392b">✕ leave unconnected</text>
+<circle cx="560" cy="128" r="6" fill="#ffd36b"/>
+<text x="576" y="133" font-size="15" font-weight="bold" fill="#fff">VCC</text>
+<circle cx="280" cy="128" r="6" fill="#ffd36b"/>
+<text x="264" y="133" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">5V / VIN</text>
+<circle cx="560" cy="162" r="6" fill="#ffd36b"/>
+<text x="576" y="167" font-size="15" font-weight="bold" fill="#fff">GND</text>
+<circle cx="280" cy="162" r="6" fill="#ffd36b"/>
+<text x="264" y="167" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GND</text>
+<circle cx="560" cy="196" r="6" fill="#ffd36b"/>
+<text x="576" y="201" font-size="15" font-weight="bold" fill="#fff">CS</text>
+<circle cx="280" cy="196" r="6" fill="#ffd36b"/>
+<text x="264" y="201" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 5</text>
+<circle cx="560" cy="230" r="6" fill="#ffd36b"/>
+<text x="576" y="235" font-size="15" font-weight="bold" fill="#fff">RESET</text>
+<circle cx="280" cy="230" r="6" fill="#ffd36b"/>
+<text x="264" y="235" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 4</text>
+<circle cx="560" cy="264" r="6" fill="#ffd36b"/>
+<text x="576" y="269" font-size="15" font-weight="bold" fill="#fff">D/C</text>
+<circle cx="280" cy="264" r="6" fill="#ffd36b"/>
+<text x="264" y="269" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 2</text>
+<circle cx="560" cy="298" r="6" fill="#ffd36b"/>
+<text x="576" y="303" font-size="15" font-weight="bold" fill="#fff">SDI</text>
+<circle cx="280" cy="298" r="6" fill="#ffd36b"/>
+<text x="264" y="303" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 23</text>
+<circle cx="560" cy="332" r="6" fill="#ffd36b"/>
+<text x="576" y="337" font-size="15" font-weight="bold" fill="#fff">SCK</text>
+<circle cx="280" cy="332" r="6" fill="#ffd36b"/>
+<text x="264" y="337" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 18</text>
+<circle cx="560" cy="366" r="6" fill="#ffd36b"/>
+<text x="576" y="371" font-size="15" font-weight="bold" fill="#fff">LED</text>
+<circle cx="280" cy="366" r="6" fill="#ffd36b"/>
+<text x="264" y="371" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">3V3</text>
+<circle cx="560" cy="400" r="6" fill="#ffd36b"/>
+<text x="576" y="405" font-size="15" font-weight="bold" fill="#fff">SDO</text>
+<circle cx="560" cy="434" r="6" fill="#ffd36b"/>
+<text x="576" y="439" font-size="15" font-weight="bold" fill="#fff">T_CLK</text>
+<circle cx="280" cy="434" r="6" fill="#ffd36b"/>
+<text x="264" y="439" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 18</text>
+<circle cx="560" cy="468" r="6" fill="#ffd36b"/>
+<text x="576" y="473" font-size="15" font-weight="bold" fill="#fff">T_CS</text>
+<circle cx="280" cy="468" r="6" fill="#ffd36b"/>
+<text x="264" y="473" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 21</text>
+<circle cx="560" cy="502" r="6" fill="#ffd36b"/>
+<text x="576" y="507" font-size="15" font-weight="bold" fill="#fff">T_DIN</text>
+<circle cx="280" cy="502" r="6" fill="#ffd36b"/>
+<text x="264" y="507" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 23</text>
+<circle cx="560" cy="536" r="6" fill="#ffd36b"/>
+<text x="576" y="541" font-size="15" font-weight="bold" fill="#fff">T_OUT</text>
+<circle cx="280" cy="536" r="6" fill="#ffd36b"/>
+<text x="264" y="541" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 19</text>
+<circle cx="560" cy="570" r="6" fill="#ffd36b"/>
+<text x="576" y="575" font-size="15" font-weight="bold" fill="#fff">T_IRQ</text>
+<circle cx="280" cy="570" r="6" fill="#ffd36b"/>
+<text x="264" y="575" text-anchor="end" font-size="15" font-weight="bold" fill="#fff">GPIO 27</text>
+<text x="420.0" y="650" text-anchor="middle" font-size="14" fill="#444">GPIO 18 and GPIO 23 each go to two display pins: join them on a breadboard row.</text>
+</svg>
